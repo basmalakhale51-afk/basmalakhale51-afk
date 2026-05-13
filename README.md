@@ -20,7 +20,8 @@
 ## 📌 Projects & Practice
 - HTML & CSS Practice (Step-in Projects)
 - Python Basics 
-- Networking Labs 
+- 🌐 Enterprise Network Design (CCNA)
+- 💻 Web Projects
 
 ## 📫 Contact Me
 - LinkedIn: (www.linkedin.com/in/basmala-khaled-a70268337)
