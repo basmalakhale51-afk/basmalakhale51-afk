@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi 👋 I'm Basmala khaled
 
-<!--
-**basmalakhale51-afk/basmalakhale51-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+🌐 Passionate about Networking & CCNA  
+💻 Also interested in Web Development  
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
+- HTML
+- CSS
+- JavaScript
+- Basic Python
+- Networking Fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+- CCNA (Routing & Switching)
+- Network Fundamentals
+- Backend Basics (Node.js)
+- MongoDB
+
+## 📌 Projects & Practice
+- HTML & CSS Practice (Step-in Projects)
+- Python Basics 
+- Networking Labs 
+
+## 📫 Contact Me
+- LinkedIn: (www.linkedin.com/in/basmala-khaled-a70268337)
+- Email: (basmalakhale51@gmail.com)
