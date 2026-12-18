@@ -51,6 +51,7 @@ Tools
 - CIB Summer Internship Program – 2026
 - Bank Misr Training Program – Round 27
 - Geno Academy – Career Skills Research Program
+- ITI – Artificial Intelligence (AI) Training Program | 90 Hours
 
 ---
 
